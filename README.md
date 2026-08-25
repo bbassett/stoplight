@@ -25,22 +25,12 @@ Polls distance every 0.1s:
 - 1-2 ft: solid red
 - < 1 ft: red/yellow/green all blink fast (0.1s) — crash warning
 
-## Install
+## Install / reinstall
+
+One command, on the Pi, does everything (installs deps, clones/updates the repo to `/home/pi/stoplight`, installs + enables + (re)starts the systemd service). Safe to re-run any time (after a `git push`) to pick up changes:
 
 ```bash
-sudo apt update
-sudo apt install -y python3-gpiozero
-mkdir -p /home/pi/stoplight
-cp stoplight.py /home/pi/stoplight/
-```
-
-## Run on boot (systemd)
-
-```bash
-sudo cp stoplight.service /etc/systemd/system/stoplight.service
-sudo systemctl daemon-reload
-sudo systemctl enable stoplight.service
-sudo systemctl start stoplight.service
+curl -fsSL https://raw.githubusercontent.com/bbassett/stoplight/main/install.sh | sh
 ```
 
 Check status / logs:
@@ -57,4 +47,3 @@ sudo systemctl stop stoplight.service
 sudo systemctl disable stoplight.service
 ```
 
-If you cloned this repo somewhere other than `/home/pi/stoplight`, edit `ExecStart` in `stoplight.service` (or the copy at `/etc/systemd/system/stoplight.service`) to match, then `sudo systemctl daemon-reload` and restart.
