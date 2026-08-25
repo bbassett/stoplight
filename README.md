@@ -27,7 +27,7 @@ Polls distance every 0.1s:
 
 ## Install / reinstall
 
-One command, on the Pi, does everything (installs deps, clones/updates the repo to `/home/pi/stoplight`, installs + enables + (re)starts the systemd service). Safe to re-run any time (after a `git push`) to pick up changes:
+One command, on the Pi, does everything (installs deps, clones/updates the repo to `/home/stoplight/stoplight`, installs + enables + (re)starts the systemd service). Safe to re-run any time (after a `git push`) to pick up changes:
 
 ```bash
 curl -fsSL https://raw.githubusercontent.com/bbassett/stoplight/main/install.sh | sh

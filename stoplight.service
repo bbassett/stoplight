@@ -4,9 +4,9 @@ After=multi-user.target
 
 [Service]
 Type=simple
-ExecStart=/usr/bin/python3 /home/pi/stoplight/stoplight.py
+ExecStart=/usr/bin/python3 /home/stoplight/stoplight/stoplight.py
 Restart=on-failure
-User=pi
+User=stoplight
 
 [Install]
 WantedBy=multi-user.target
