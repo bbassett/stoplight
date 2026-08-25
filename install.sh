@@ -2,7 +2,7 @@
 set -e
 
 REPO_URL="https://github.com/bbassett/stoplight.git"
-INSTALL_DIR="/home/pi/stoplight"
+INSTALL_DIR="/home/stoplight/stoplight"
 SERVICE_NAME="stoplight.service"
 
 echo "Installing dependencies..."
